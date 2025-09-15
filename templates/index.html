@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Trainee Mini Project Tracker</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body>
+    <div id="app" class="p-5">
+        <h1 class="text-2xl font-bold mb-4">Mini Projects</h1>
+        <button onclick="fetchProjects()" class="bg-blue-500 text-white px-4 py-2 rounded">Load Projects</button>
+        <div id="projectsList" class="mt-4"></div>
+    </div>
+
+<form id="projectForm" class="space-y-4">
+    <input type="text" id="title" placeholder="Title" required class="input" />
+    <textarea id="description" placeholder="Description" required class="input"></textarea>
+    <select id="priority" class="input">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+    </select>
+    <input type="date" id="due_date" required class="input" />
+    <button type="submit" class="bg-green-500 text-white px-4 py-2 rounded">Save</button>
+</form>
+
+
+
+    <script src="axios.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
